@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="A small study break picker built with HTML, SCSS and JavaScript."
+  >
+
+  <title>Study Break Picker</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="break-picker">
+    <section class="break-card">
+      <p class="break-card__label">
+        Study Break Picker
+      </p>
+
+      <div
+        class="break-card__emoji"
+        id="break-emoji"
+        aria-hidden="true"
+      >
+        📚
+      </div>
+
+      <h1
+        class="break-card__title"
+        id="break-title"
+      >
+        Choose a break
+      </h1>
+
+      <p
+        class="break-card__message"
+        id="break-message"
+        aria-live="polite"
+      >
+        Pick a break type below.
+      </p>
+
+      <div class="break-card__buttons">
+        <button
+          class="break-button"
+          type="button"
+          data-emoji="⚡"
+          data-title="Quick Break"
+          data-activity-one="Drink a glass of water."
+          data-activity-two="Look away from your screen for one minute."
+          data-activity-three="Stand up and stretch your arms."
+        >
+          Quick Break
+        </button>
+
+        <button
+          class="break-button"
+          type="button"
+          data-emoji="🏃"
+          data-title="Active Break"
+          data-activity-one="Walk around the room for two minutes."
+          data-activity-two="Do ten simple squats."
+          data-activity-three="Stretch your back and shoulders."
+        >
+          Active Break
+        </button>
+
+        <button
+          class="break-button"
+          type="button"
+          data-emoji="🌿"
+          data-title="Calm Break"
+          data-activity-one="Take five slow breaths."
+          data-activity-two="Close your eyes for one minute."
+          data-activity-three="Listen to one relaxing song."
+        >
+          Calm Break
+        </button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
